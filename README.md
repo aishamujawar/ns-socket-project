@@ -2,7 +2,7 @@
 
 ## Overview
 
-**Book Worms** is a mobile-based reading tracker application developed as part of a Network Sockets (NS) project.
+**Book Worms** is a mobile-based reading tracker application.
 
 The system demonstrates **client–server communication using raw TCP sockets**, where:
 - A **Flutter mobile application** acts as the client
