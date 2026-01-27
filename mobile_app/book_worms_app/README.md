@@ -1,14 +1,3 @@
-Got it — **clean, professional README, no emojis, proper Markdown, examiner-safe, GitHub-ready**.
-Below is a **complete Flutter app README** you can copy-paste as:
-
-```
-mobile_app/README.md
-```
-
-(or `book_worms_app/README.md`, depending on your structure)
-
----
-
 # Book Worms — Flutter Mobile Application
 
 ## Overview
